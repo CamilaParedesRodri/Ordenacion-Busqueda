@@ -1,0 +1,16 @@
+# Compilación de Maven
+target/
+*.class
+
+# Configuración local de IDE
+.idea/
+*.iml
+.vscode/
+nbproject/private/
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Archivos de herramientas locales de modernización de Java
+.github/modernize/
